@@ -1,0 +1,125 @@
+{
+  "best_model": "Logistic Regression",
+  "benchmarks": {
+    "Logistic Regression": {
+      "accuracy": 0.9633,
+      "sensitivity_recall": 0.8525,
+      "specificity": 0.9916,
+      "precision": 0.963,
+      "f1_score": 0.9043,
+      "roc_auc": 0.9938,
+      "cv_roc_auc_mean": 0.9949,
+      "cv_roc_auc_std": 0.0061,
+      "confusion_matrix": [
+        [
+          237,
+          2
+        ],
+        [
+          9,
+          52
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.96,
+      "sensitivity_recall": 0.8525,
+      "specificity": 0.9874,
+      "precision": 0.9455,
+      "f1_score": 0.8966,
+      "roc_auc": 0.9933,
+      "cv_roc_auc_mean": 0.9931,
+      "cv_roc_auc_std": 0.0067,
+      "confusion_matrix": [
+        [
+          236,
+          3
+        ],
+        [
+          9,
+          52
+        ]
+      ]
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.96,
+      "sensitivity_recall": 0.8361,
+      "specificity": 0.9916,
+      "precision": 0.9623,
+      "f1_score": 0.8947,
+      "roc_auc": 0.9895,
+      "cv_roc_auc_mean": 0.9893,
+      "cv_roc_auc_std": 0.0055,
+      "confusion_matrix": [
+        [
+          237,
+          2
+        ],
+        [
+          10,
+          51
+        ]
+      ]
+    },
+    "Support Vector Machine": {
+      "accuracy": 0.95,
+      "sensitivity_recall": 0.8361,
+      "specificity": 0.9791,
+      "precision": 0.9107,
+      "f1_score": 0.8718,
+      "roc_auc": 0.9927,
+      "cv_roc_auc_mean": 0.9946,
+      "cv_roc_auc_std": 0.0051,
+      "confusion_matrix": [
+        [
+          234,
+          5
+        ],
+        [
+          10,
+          51
+        ]
+      ]
+    },
+    "Neural Network (MLP)": {
+      "accuracy": 0.95,
+      "sensitivity_recall": 0.8361,
+      "specificity": 0.9791,
+      "precision": 0.9107,
+      "f1_score": 0.8718,
+      "roc_auc": 0.9895,
+      "cv_roc_auc_mean": 0.9926,
+      "cv_roc_auc_std": 0.0091,
+      "confusion_matrix": [
+        [
+          234,
+          5
+        ],
+        [
+          10,
+          51
+        ]
+      ]
+    },
+    "K-Nearest Neighbors": {
+      "accuracy": 0.9433,
+      "sensitivity_recall": 0.7541,
+      "specificity": 0.9916,
+      "precision": 0.9583,
+      "f1_score": 0.844,
+      "roc_auc": 0.9739,
+      "cv_roc_auc_mean": 0.9688,
+      "cv_roc_auc_std": 0.0245,
+      "confusion_matrix": [
+        [
+          237,
+          2
+        ],
+        [
+          15,
+          46
+        ]
+      ]
+    }
+  }
+}

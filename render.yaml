@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: cardiocare-ai-platform
+    env: python
+    buildCommand: pip install -r requirements.txt && python train.py
+    startCommand: gunicorn --workers=2 --bind=0.0.0.0:$PORT api:app
+    plan: free
+    envVars:
+      - key: PORT
+        value: 5000
